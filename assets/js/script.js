@@ -85,3 +85,87 @@ btnA.addEventListener("click", () =>{
 btnB.addEventListener("click", () =>{
     imgVacia.src = "";
 });
+
+const btnFoto1 = document.getElementById("btnFoto1");
+const imgFoto1 = document.getElementById("imgFoto1");
+const btnFoto2 = document.getElementById("btnFoto2");
+const imgFoto2 = document.getElementById("imgFoto2");
+const btnFoto3 = document.getElementById("btnFoto3");
+const imgFoto3 = document.getElementById("imgFoto3");
+const btnFoto4 = document.getElementById("btnFoto4");
+const imgFoto4 = document.getElementById("imgFoto4");
+const btnFoto5 = document.getElementById("btnFoto5");
+const imgFoto5 = document.getElementById("imgFoto5");
+
+btnFoto1.addEventListener("click", () => {
+  imgFoto1.style.display = "block";
+  imgFoto2.style.display = "none";
+  imgFoto3.style.display = "none";
+  imgFoto4.style.display = "none";
+  imgFoto5.style.display = "none";
+});
+btnFoto2.addEventListener("click", () => {
+  imgFoto2.style.display = "block";
+  imgFoto1.style.display = "none";
+  imgFoto3.style.display = "none";
+  imgFoto4.style.display = "none";
+  imgFoto5.style.display = "none";
+});
+btnFoto3.addEventListener("click", () => {
+  imgFoto3.style.display = "block";
+  imgFoto2.style.display = "none";
+  imgFoto1.style.display = "none";
+  imgFoto4.style.display = "none";
+  imgFoto5.style.display = "none";
+});
+btnFoto4.addEventListener("click", () => {
+  imgFoto4.style.display = "block";
+  imgFoto2.style.display = "none";
+  imgFoto3.style.display = "none";
+  imgFoto1.style.display = "none";
+  imgFoto5.style.display = "none";
+});
+btnFoto5.addEventListener("click", () => {
+  imgFoto5.style.display = "block";
+  imgFoto2.style.display = "none";
+  imgFoto3.style.display = "none";
+  imgFoto4.style.display = "none";
+  imgFoto1.style.display = "none";
+});
+
+const selectColors = document.getElementById("selectColors");
+
+selectColors.addEventListener("change", () => {
+  selectColors.style.backgroundColor = selectColors.value;
+});
+
+const btnVideo1 = document.getElementById("btnVideo1");
+const video1 = document.getElementById("video1");
+const btnVideo2 = document.getElementById("btnVideo2");
+const video2 = document.getElementById("video2");
+const btnVideo3 = document.getElementById("btnVideo3");
+const video3 = document.getElementById("video3");
+
+btnVideo1.addEventListener("click", () => {
+  video1.style.display = "block";
+  video2.style.display = "none";
+  video3.style.display = "none";
+});
+btnVideo2.addEventListener("click", () => {
+  video2.style.display = "block";
+  video1.style.display = "none";
+  video3.style.display = "none";
+});
+btnVideo3.addEventListener("click", () => {
+  video3.style.display = "block";
+  video2.style.display = "none";
+  video1.style.display = "none";
+});
+
+const formTitle = document.getElementById("formTitle");
+const txtToH1 = document.getElementById("txtToH1");
+const btnForm = document.getElementById("btnForm");
+
+btnForm.addEventListener("click", () => {
+  formTitle.textContent = txtToH1.value;
+});
