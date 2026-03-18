@@ -24,10 +24,10 @@ let numCounter = 0;
 
 // darkMode.className="boton_oscuro"
 btnInterruptor.addEventListener("click", () => {
-  if (interruptorTitle.innerText == "El interruptor") {
-    interruptorTitle.innerText = "";
+  if (interruptorTitle.innerText == "Apagado") {
+    interruptorTitle.innerText = "Encendido";
   } else {
-    interruptorTitle.innerText = "El interruptor";
+    interruptorTitle.innerText = "Apagado";
   }
 });
 
